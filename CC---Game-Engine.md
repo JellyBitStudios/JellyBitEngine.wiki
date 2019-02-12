@@ -6,6 +6,5 @@ Lorem ipsum etc...
 
 mimimi mi mimi.
 
-* Lorem
+* [Scripting System](https://github.com/JellyBitStudios/JellyBitEngine/wiki/Scripting-System)
 
-mi
