@@ -28,15 +28,23 @@
 
 # Introduction
 
-This is the Tech Desing document for Warcraft II: The Stolen Artifacts. We will develop this projuect using C++ and SDL
+This is the Tech Desing document for INSERT HERE FINAL NAME. We will develop this projuect using C++ and SDL
 
 # Technical goals
 
-- Randomly generated map
-- 2D ortogonal world
+- 3D Engine that supplies systems or tecnologies like:
+    * Skeletal animation system
+    * Particle system
+    * Scripting
+    * Shaders
+    * Audio system
+    * AI system
+    * UI system
+    * Physics system
+    * Recast and detour
+- Support 3D scenaries with multiples instancies
 - Resouce managment
-- Control of allies
-- RTS battle sistem
+- Hack and Slash battle system
 
 # Target Platform
 
@@ -50,11 +58,11 @@ This is the Tech Desing document for Warcraft II: The Stolen Artifacts. We will 
 
 # External Tools to develop
 
-We will use Visual Studio Community 2017 v15.5.6, paint.net v4.0.19 and Tiled .
+We will use Visual Studio Community 2017 v15.5.6.
 
 # Branching
 
-We will have 3 main active branches: Master, Bug fixes and development
+We will have 3 main active branches: Master, Bug fixes and development. In addition, during the project, additional branched may be created to work with scrum teams.
 
 In the development branch we will, for every new feature implemented in the game, create a new branch to avoid conflicts between two different features that are being implemented at the same time. This development branches will always merge and pull from Development.<br>
 Before pulling to Development you have to chek the code compiles and does not crash.<br>
