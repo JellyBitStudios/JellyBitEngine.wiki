@@ -519,58 +519,6 @@ Assets will be distributed in textures and sounds. Textures in map textures and 
 In the map folder will be 2 more folders, one for map types and the other for the rooms (distributed in diferent pulls).<br>
 In the save game folder will be all the saved games.
 
-
-# Version list
-
-### 0.1
-
->Camera movement<br>
->Player base<br>
->Enemy base<br>
-
-### 0.2
-
->Random generated map system<br>
->Colliders<br>
->Player troops<br>
-
-### 0.3
-
->Pathfinding<br>
->Group movement<br>
-
-### 0.4
-
->UI Menu<br>
->Allies random spawn<br>
-
-### 0.5
-
->Enemies random spawn<br>
->Enemies AI<br>
-
-### 0.6
-
->Battle sistem<br>
->Minimap<br>
-
-### 0.7
-
->Fog of war<br>
->Portal and Hero Location<br>
-
-### 0.8
-
->Boss<br>
->New characters<br>
-
-### 0.9
-
->Polish<br>
->Bugs fixed<br>
-
-### 1.0
-
 >Last bugs fixed<br>
 
 
@@ -581,5 +529,3 @@ We will be using STL and SDL libraries, also brofiller.
 # Build delivery method.
 
 We will be using AppVeyor to draft a new release on every commit in the Development branch, as the commits in the Development branch will always be a new feature implemented, we will have a release for every feature implemented.
-
-<p align="left"><a a href="https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible">< Previous</a><span align="right"><a a href=""> </a><span align="right"><a a href="">|</a><span align="right"><a a href=""> </a><span align="right"><a a href="https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan">Next ></a></span></p>
